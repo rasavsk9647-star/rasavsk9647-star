@@ -20,7 +20,7 @@
 ```ts
 const misba = {
   role: "Frontend Developer",
-  experience: "2.5+ years · 50+ live client projects",
+  experience: "~3 years (incl. 9-month internship) · 50+ live client projects",
   domains: ["Healthcare SaaS", "ERP", "Event booking", "E-commerce"],
   clients: ["India", "Australia", "New Zealand", "UAE"],
   focus: "Clean, fast, easy-to-use screens for real businesses",
