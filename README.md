@@ -1,120 +1,88 @@
-<p align="center">
-  <img src="./assets/header.svg" alt="Golam Misba Uddin Sekh, Frontend Developer" width="100%"/>
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/golam-misba-uddin-sekh/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-  <a href="mailto:misbaseikh27@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-  <img src="https://img.shields.io/badge/Status-Open_to_work-2EA043?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/Based_in-Rajkot,_India-FF8A3D?style=for-the-badge"/>
-</p>
+<a href="https://misbaseikh.netlify.app"><img src="./profile/cards/header.svg" width="100%" alt="Golam Misba Uddin Sekh - Frontend Developer"/></a>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=FF8A3D&center=true&vCenter=true&width=640&lines=SaaS+web+apps+%C2%B7+Admin+panels+%C2%B7+Mobile+apps;React.js+%C2%B7+Next.js+%C2%B7+React+Native+%C2%B7+TypeScript;50%2B+live+client+projects+shipped;Immediate+joiner+%E2%80%94+let's+build+something" alt="Typing intro"/>
-</p>
+<a href="https://misbaseikh.netlify.app"><img src="./profile/cards/btn-portfolio.svg" height="48" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/golam-misba-uddin-sekh"><img src="./profile/cards/btn-linkedin.svg" height="48" alt="LinkedIn"/></a>
+<a href="mailto:misbaseikh27@gmail.com"><img src="./profile/cards/btn-email.svg" height="48" alt="Email"/></a>
+<a href="https://github.com/rasavsk9647-star"><img src="./profile/cards/btn-github.svg" height="48" alt="GitHub"/></a>
 
----
+<img src="./profile/cards/about.svg" width="100%" alt="About me"/>
 
-### 👨‍💻 About me
+<img src="./profile/cards/highlights.svg" width="100%" alt="Highlights"/>
 
-```ts
-const misba = {
-  role: "Frontend Developer",
-  experience: "~3 years (incl. 9-month internship) · 50+ live client projects",
-  domains: ["Healthcare SaaS", "ERP", "Event booking", "E-commerce"],
-  clients: ["India", "Australia", "New Zealand", "UAE"],
-  focus: "Clean, fast, easy-to-use screens for real businesses",
-  exploring: ["AI features with Gemini & Claude APIs", "Full-stack"],
-  available: "Immediately",
-};
-```
+<img src="./profile/cards/stack.svg" width="100%" alt="Tech stack"/>
 
----
+</div>
 
-### 🛠 Tech stack
+## Projects
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,redux,tailwind,vite,html,css,sass&perline=10" alt="Frontend stack"/>
-  <br/>
-  <img src="https://skillicons.dev/icons?i=materialui,bootstrap,threejs,firebase,git,github,vscode,postman,androidstudio&perline=10" alt="Tools"/>
-</p>
+<div align="center">
 
-| Area | What I use |
-|---|---|
-| **Web** | React.js, Next.js, Astro, Vite, PWA |
-| **Mobile** | React Native, Ionic, Capacitor, Android Studio, Xcode |
-| **State & data** | Redux Toolkit, Zustand, TanStack Query, REST APIs, Axios, Socket.io |
-| **UI & motion** | Tailwind CSS, Material UI, Ant Design, Bootstrap, SASS, GSAP, Framer Motion, Lenis, Three.js |
-| **Services** | Firebase, Razorpay, Gemini API |
+<a href="https://misbaseikh.netlify.app"><img src="./profile/cards/project-patient-pulse.svg" width="49%" alt="Patient Pulse"/></a>
+<a href="https://misbaseikh.netlify.app"><img src="./profile/cards/project-fizzyfox.svg" width="49%" alt="FizzyFox"/></a>
+<a href="https://misbaseikh.netlify.app"><img src="./profile/cards/project-goodguilt.svg" width="49%" alt="GoodGuilt"/></a>
+<a href="https://misbaseikh.netlify.app"><img src="./profile/cards/project-escape-stays.svg" width="49%" alt="Escape Stays"/></a>
+<a href="https://misbaseikh.netlify.app"><img src="./profile/cards/project-event-pass.svg" width="49%" alt="Event Pass - Kala Collective"/></a>
+<a href="https://misbaseikh.netlify.app"><img src="./profile/cards/project-fancyla.svg" width="49%" alt="Fancyla"/></a>
+<a href="https://misbaseikh.netlify.app"><img src="./profile/cards/project-industrial-erp.svg" width="49%" alt="Industrial ERP"/></a>
+<a href="https://misbaseikh.netlify.app"><img src="./profile/cards/project-dental.svg" width="49%" alt="Dental Hospital Software"/></a>
 
----
+</div>
 
-### 🚀 Projects I've built
+## Project demos
 
-> Client code is private, so here is what each project does and what I built.
+Screen recordings of real client work. Full case studies are on my [portfolio](https://misbaseikh.netlify.app).
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### Patient Pulse - hospital feedback admin panel
 
-**🏥 Hospital Feedback & Complaint SaaS**<br/>
-Multi-hospital web app, admin panel and mobile app for OPD, IPD, staff and consultant feedback. Live ticket status with Socket.io, push notifications, and an AI weekly summary (tested with the Gemini API).<br/>
-`React` `Vite` `Redux` `Socket.io` `Firebase`
+https://github.com/user-attachments/assets/68ff85c9-339e-4489-944c-e552ec1ea644
 
-</td>
-<td width="50%" valign="top">
+### FizzyFox - entertainment centre website
 
-**🎟 Event Pass Booking Platform**<br/>
-Online Navratri pass booking with OTP login, Razorpay payments, QR passes with PDF download, and an admin panel for scan entry, refunds and reports.<br/>
-`React` `Ionic` `Capacitor` `Razorpay` `Firebase`
+https://github.com/user-attachments/assets/0654e5f1-25c3-4fed-8700-633baf0a3eb1
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+### FizzyFox - admin console
 
-**💍 Jewellery E-commerce Platform**<br/>
-Online store with wishlist, cart, coupons and Razorpay checkout, an admin panel, and a React Native billing app for the shop counter.<br/>
-`React` `Ionic` `React Native` `TypeScript` `TanStack Query`
+https://github.com/user-attachments/assets/e10afc83-ff38-4949-abea-bd6d6aa89dd1
 
-</td>
-<td width="50%" valign="top">
+### Fancyla - jewellery e-commerce
 
-**🏭 Industrial ERP Software**<br/>
-Factory admin panel and mobile app for stock in/out, workers, production reports and delivery tracking.<br/>
-`Ionic` `React Native` `TypeScript` `Zustand` `TanStack Query`
+https://github.com/user-attachments/assets/5f83158c-fd76-40e9-8ed0-112394bdab90
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+### Event Pass - Kala Collective event website
 
-**🦷 Dental Hospital Management Software**<br/>
-Appointment booking, doctor scheduling and patient-record screens, with separate versions for Australia, New Zealand and the UAE.<br/>
-`React` `Vite` `REST APIs`
+https://github.com/user-attachments/assets/2393a7fd-156c-40c1-a085-4546abbee4a2
 
-</td>
-<td width="50%" valign="top">
+### Escape Stays - resort & villa booking
 
-**🎮 Indoor Entertainment Centre Platform**<br/>
-Animated website, admin panel for games, offers and café, and a customer app with wallet, rewards and QR entry.<br/>
-`React` `Tailwind` `GSAP` `Ionic` `React Native`
+https://github.com/user-attachments/assets/fc8dc05d-8229-4924-9c41-908d4a9a3ab6
 
-</td>
-</tr>
-</table>
+### GoodGuilt - 3D snack store
 
----
+https://github.com/user-attachments/assets/335e38b5-a0e0-4afe-bf07-40ce6eb2bf7b
 
-### 📊 GitHub activity
+## GitHub activity
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=rasavsk9647-star&theme=tokyonight&hide_border=true&background=0B1220&ring=FF8A3D&fire=FF8A3D&currStreakLabel=FF8A3D" alt="GitHub streak"/>
-</p>
+<div align="center">
 
+<img src="./profile/cards/stats.svg" width="49%" alt="GitHub stats"/>
+<img src="./profile/cards/languages.svg" width="49%" alt="Languages"/>
 
----
+<img src="./profile/cards/streak.svg" width="100%" alt="Contribution streak"/>
 
-<p align="center">
-  <b>Looking for a frontend developer who ships?</b> Let's talk on <a href="https://www.linkedin.com/in/golam-misba-uddin-sekh/">LinkedIn</a> or at <a href="mailto:misbaseikh27@gmail.com">misbaseikh27@gmail.com</a>.
-</p>
+<img src="./profile/cards/contributions.svg" width="100%" alt="Contribution calendar"/>
+
+<img src="./profile/cards/ribbon.svg" width="100%" alt="Last 60 days"/>
+
+<img src="./profile/cards/trophies.svg" width="100%" alt="Trophies"/>
+
+<img src="./profile/cards/achievements.svg" width="100%" alt="GitHub achievements"/>
+
+<img src="./profile/cards/footer.svg" width="100%" alt="Thanks for stopping by"/>
+
+<img src="https://komarev.com/ghpvc/?username=rasavsk9647-star&color=FF8A3D&style=flat-square&label=profile+views" alt="Profile views"/>
+
+<sub>Cards are animated SVGs rendered by <code>profile/render.py</code> and refreshed daily by a GitHub Action.</sub>
+
+</div>
