@@ -19,6 +19,8 @@
 
 <div align="center">
 
+<a href="https://misbaseikh.netlify.app"><img src="./profile/cards/ai-project.svg" width="100%" alt="AI News and Jobs Engine"/></a>
+
 <a href="https://misbaseikh.netlify.app"><img src="./profile/cards/project-patient-pulse.svg" width="49%" alt="Patient Pulse"/></a>
 <a href="https://misbaseikh.netlify.app"><img src="./profile/cards/project-fizzyfox.svg" width="49%" alt="FizzyFox"/></a>
 <a href="https://misbaseikh.netlify.app"><img src="./profile/cards/project-goodguilt.svg" width="49%" alt="GoodGuilt"/></a>
@@ -34,33 +36,23 @@
 
 Screen recordings of real client work. Full case studies are on my [portfolio](https://misbaseikh.netlify.app).
 
-### Patient Pulse - hospital feedback admin panel
-
-https://github.com/user-attachments/assets/68ff85c9-339e-4489-944c-e552ec1ea644
-
-### FizzyFox - entertainment centre website
-
-https://github.com/user-attachments/assets/0654e5f1-25c3-4fed-8700-633baf0a3eb1
-
-### FizzyFox - admin console
-
-https://github.com/user-attachments/assets/e10afc83-ff38-4949-abea-bd6d6aa89dd1
-
-### Fancyla - jewellery e-commerce
-
-https://github.com/user-attachments/assets/5f83158c-fd76-40e9-8ed0-112394bdab90
-
-### Event Pass - Kala Collective event website
-
-https://github.com/user-attachments/assets/2393a7fd-156c-40c1-a085-4546abbee4a2
-
-### Escape Stays - resort & villa booking
-
-https://github.com/user-attachments/assets/fc8dc05d-8229-4924-9c41-908d4a9a3ab6
-
-### GoodGuilt - 3D snack store
-
-https://github.com/user-attachments/assets/335e38b5-a0e0-4afe-bf07-40ce6eb2bf7b
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><b>FizzyFox · website</b><br/><br/><video src="https://github.com/user-attachments/assets/0654e5f1-25c3-4fed-8700-633baf0a3eb1" width="100%" controls muted></video></td>
+<td width="50%" align="center" valign="top"><b>FizzyFox · admin console</b><br/><br/><video src="https://github.com/user-attachments/assets/e10afc83-ff38-4949-abea-bd6d6aa89dd1" width="100%" controls muted></video></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><b>Patient Pulse · admin panel</b><br/><br/><video src="https://github.com/user-attachments/assets/68ff85c9-339e-4489-944c-e552ec1ea644" width="100%" controls muted></video></td>
+<td width="50%" align="center" valign="top"><b>Fancyla · jewellery store</b><br/><br/><video src="https://github.com/user-attachments/assets/5f83158c-fd76-40e9-8ed0-112394bdab90" width="100%" controls muted></video></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><b>Event Pass · Kala Collective</b><br/><br/><video src="https://github.com/user-attachments/assets/2393a7fd-156c-40c1-a085-4546abbee4a2" width="100%" controls muted></video></td>
+<td width="50%" align="center" valign="top"><b>Escape Stays · resort booking</b><br/><br/><video src="https://github.com/user-attachments/assets/fc8dc05d-8229-4924-9c41-908d4a9a3ab6" width="100%" controls muted></video></td>
+</tr>
+<tr>
+<td colspan="2" align="center" valign="top"><b>GoodGuilt · 3D snack store</b><br/><br/><video src="https://github.com/user-attachments/assets/335e38b5-a0e0-4afe-bf07-40ce6eb2bf7b" width="70%" controls muted></video></td>
+</tr>
+</table>
 
 ## GitHub activity
 
